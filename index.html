@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ИП STT</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <h3>Индивидуальное предприятие "Сабур Тимур Ташевлер" (STT)</h3>
+                <nav>
+                    <ul>
+                        <li><a href="#about">О нас</a></li>
+                        <li class="dropdown">
+                            <a href="#products" class="dropdown-toggle">Наши продукции</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="#gypsum-details">Гипс</a></li>
+                                <li><a href="#salt-details">Соль</a></li>
+                                <li><a href="#putty-details">Шпаклёвки</a></li>
+                                <li><a href="#tile-glue-details">Кафельный клей</a></li>
+                                <li><a href="#lime-details">Известь</a></li>
+                                <li><a href="#drywall-details">ГКЛ</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#partners">Партнеры</a></li>
+                        <li><a href="#contacts">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="slideshow">
+        <div class="container">
+            <div class="slide">
+                <img src="https://img02.flagma-tm.com/photo/gips-1739139_zoom.jpg" alt="Гипс" loading="lazy">
+            </div>
+            <div class="slide">
+                <img src="https://img01.flagma-tm.com/photo/kamennaya-sol-1742479_big.jpg" alt="Соль" loading="lazy">
+            </div>
+            <div class="slide">
+                <img src="https://img02.flagma-tm.com/photo/shpaklevka-1739133_zoom.jpg" alt="Шпаклёвки" loading="lazy">
+            </div>
+            <div class="slide">
+                <img src="https://img01.flagma-tm.com/photo/kafelny-kley-1739137_zoom.jpg" alt="Кафельный клей" loading="lazy">
+            </div>
+            <div class="slide">
+                <img src="https://img01.flagma-tm.com/photo/izvest-gashenaya-pushonka-1739134_big.jpg" alt="Известь" loading="lazy">
+            </div>
+            <div class="slide">
+                <img src="https://img02.flagma-tm.com/photo/gipsokarton-9-5-mm-1739135_big.jpg" alt="ГКЛ" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <h2>О нас</h2>
+            <p>Компания «СтройМатериалы» была основана в 1998 году как небольшой семейный бизнес по поставке строительных материалов в Москве. На момент основания в штате работало всего 15 человек, преимущественно занятых логистикой и продажами. Сегодня наша команда насчитывает более 150 профессионалов, включая инженеров, менеджеров и специалистов по качеству.</p>
+            <p>Мы специализируемся на производстве и поставке строительных материалов: гипса, соли, шпаклёвок, кафельного клея, извести и гипсокартонных листов (ГКЛ). Наша продукция используется в строительстве жилых домов, коммерческих объектов и инфраструктурных проектов по всей России и за её пределами.</p>
+            <p>За годы работы мы достигли значительных успехов: построили два современных завода, внедрили автоматизированные линии контроля качества и получили сертификаты ISO 9001. Наши материалы поставляются в 10 стран СНГ и Европы, причём гипс и кафельный клей особенно популярны благодаря их надёжности и доступной цене.</p>
+            <p>Наша цель — стать лидером рынка строительных материалов в Восточной Европе к 2030 году. Мы продолжаем инвестировать в экологичные технологии и расширять ассортимент, чтобы удовлетворять потребности клиентов.</p>
+        </div>
+    </section>
+
+    <section class="products" id="products">
+        <div class="container">
+            <h2>Наши продукции</h2>
+            <div class="product-grid">
+                <div class="product-card" data-product="gypsum" onclick="scrollToProduct('gypsum-details')">
+                    <div class="product-front">
+                        <img src="https://img02.flagma-tm.com/photo/gips-1739139_zoom.jpg" alt="Гипс" loading="lazy">
+                        <h3>Гипс</h3>
+                    </div>
+                    <div class="product-back">
+                        <ul>
+                            <li>Адгезия: высокая</li>
+                            <li>Схватывание: 10-15 мин</li>
+                            <li>Упаковка: 25 кг</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card" data-product="salt" onclick="scrollToProduct('salt-details')">
+                    <div class="product-front">
+                        <img src="https://img01.flagma-tm.com/photo/kamennaya-sol-1742479_big.jpg" alt="Соль" loading="lazy">
+                        <h3>Соль</h3>
+                    </div>
+                    <div class="product-back">
+                        <ul>
+                            <li>Чистота: 99%</li>
+                            <li>Упаковка: 50 кг</li>
+                            <li>Тип: техническая</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card" data-product="putty" onclick="scrollToProduct('putty-details')">
+                    <div class="product-front">
+                        <img src="https://img02.flagma-tm.com/photo/shpaklevka-1739133_zoom.jpg" alt="Шпаклёвки" loading="lazy">
+                        <h3>Шпаклёвки</h3>
+                    </div>
+                    <div class="product-back">
+                        <ul>
+                            <li>Тип: сухая/готовая</li>
+                            <li>Упаковка: 20 кг</li>
+                            <li>Для внутренних работ</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card" data-product="tile-glue" onclick="scrollToProduct('tile-glue-details')">
+                    <div class="product-front">
+                        <img src="https://img01.flagma-tm.com/photo/kafelny-kley-1739137_zoom.jpg" alt="Кафельный клей" loading="lazy">
+                        <h3>Кафельный клей</h3>
+                    </div>
+                    <div class="product-back">
+                        <ul>
+                            <li>Прочность: высокая</li>
+                            <li>Упаковка: 25 кг</li>
+                            <li>Для плитки</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card" data-product="lime" onclick="scrollToProduct('lime-details')">
+                    <div class="product-front">
+                        <img src="https://img01.flagma-tm.com/photo/izvest-gashenaya-pushonka-1739134_big.jpg" alt="Известь" loading="lazy">
+                        <h3>Известь</h3>
+                    </div>
+                    <div class="product-back">
+                        <ul>
+                            <li>Тип: гашеная</li>
+                            <li>Упаковка: 30 кг</li>
+                            <li>Для штукатурки</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="product-card" data-product="drywall" onclick="scrollToProduct('drywall-details')">
+                    <div class="product-front">
+                        <img src="https://img02.flagma-tm.com/photo/gipsokarton-9-5-mm-1739135_big.jpg" alt="ГКЛ" loading="lazy">
+                        <h3>ГКЛ</h3>
+                    </div>
+                    <div class="product-back">
+                        <ul>
+                            <li>Размер: 1200x2500 мм</li>
+                            <li>Толщина: 12.5 мм</li>
+                            <li>Для перегородок</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-details">
+                <div id="gypsum-details" class="product-detail">
+                    <div class="product-detail-image">
+                        <div class="detail-slider">
+                            <img src="https://img02.flagma-tm.com/photo/gips-1739139_zoom.jpg" alt="Гипс 1" class="detail-slide active" loading="lazy">
+                            <img src="https://via.placeholder.com/300x200?text=Гипс+2" alt="Гипс 2" class="detail-slide" loading="lazy">
+                            <img src="https://via.placeholder.com/300x200?text=Гипс+3" alt="Гипс 3" class="detail-slide" loading="lazy">
+                        </div>
+                        <div class="slider-dots">
+                            <span class="dot active" data-slide="0"></span>
+                            <span class="dot" data-slide="1"></span>
+                            <span class="dot" data-slide="2"></span>
+                        </div>
+                    </div>
+                    <div class="product-detail-content">
+                        <h3>Гипс</h3>
+                        <p>Наш гипс — это высококачественный материал, идеально подходящий для строительных и отделочных работ. Он обладает отличной адгезией и быстрым временем схватывания, что делает его универсальным выбором для профессионалов.</p>
+                        <h4>Характеристики:</h4>
+                        <ul>
+                            <li>Адгезия: высокая</li>
+                            <li>Время схватывания: 10-15 минут</li>
+                            <li>Упаковка: 25 кг</li>
+                            <li>Цвет: белый</li>
+                            <li>Прочность на сжатие: ≥ 5 МПа</li>
+                        </ul>
+                        <h4>Применение:</h4>
+                        <p>Используется для штукатурки стен, создания декоративных элементов, заливки форм и ремонта поверхностей.</p>
+                    </div>
+                </div>
+                <div id="salt-details" class="product-detail">
+                    <div class="product-detail-image">
+                        <div class="detail-slider">
+                            <img src="https://img01.flagma-tm.com/photo/kamennaya-sol-1742479_big.jpg" alt="Соль 1" class="detail-slide active" loading="lazy">
+                            <img src="https://via.placeholder.com/300x200?text=Соль+2" alt="Соль 2" class="detail-slide" loading="lazy">
+                            <img src="https://via.placeholder.com/300x200?text=Соль+3" alt="Соль 3" class="detail-slide" loading="lazy">
+                        </div>
+                        <div class="slider-dots">
+                            <span class="dot active" data-slide="0"></span>
+                            <span class="dot" data-slide="1"></span>
+                            <span class="dot" data-slide="2"></span>
+                        </div>
+                    </div>
+                    <div class="product-detail-content">
+                        <h3>Соль</h3>
+                        <p>Техническая соль нашего производства отличается высокой чистотой и подходит для различных промышленных и строительных нужд.</p>
+                        <h4>Характеристики:</h4>
+                        <ul>
+                            <li>Чистота: 99%</li>
+                            <li>Упаковка: 50 кг</li>
+                            <li>Тип: техническая</li>
+                            <li>Гранулометрия: 0.5-5 мм</li>
+                        </ul>
+                        <h4>Применение:</h4>
+                        <p>Применяется для посыпки дорог зимой, в химической промышленности и для водоочистки.</p>
+                    </div>
+                </div>
+                <div id="putty-details" class="product-detail">
+                    <div class="product-detail-image">
+                        <div class="detail-slider">
+                            <img src="https://img02.flagma-tm.com/photo/shpaklevka-1739133_zoom.jpg" alt="Шпаклёвки 1" class="detail-slide active" loading="lazy">
+                            <img src="https://via.placeholder.com/300x200?text=Шпаклёвки+2" alt="Шпаклёвки 2" class="detail-slide" loading="lazy">
+                            <img src="https://via.placeholder.com/300x200?text=Шпаклёвки+3" alt="Шпаклёвки 3" class="detail-slide" loading="lazy">
+                        </div>
+                        <div class="slider-dots">
+                            <span class="dot active" data-slide="0"></span>
+                            <span class="dot" data-slide="1"></span>
+                            <span class="dot" data-slide="2"></span>
+                        </div>
+                    </div>
+                    <div class="product-detail-content">
+                        <h3>Шпаклёвки</h3>
+                        <p>Наши шпаклёвки обеспечивают идеально гладкую поверхность для последующей покраски или оклейки обоями.</p>
+                        <h4>Характеристики:</h4>
+                        <ul>
+                            <li>Тип: сухая/готовая</li>
+                            <li>Упаковка: 20 кг</li>
+                            <li>Толщина слоя: до 3 мм</li>
+                            <li>Время высыхания: 4-6 часов</li>
+                        </ul>
+                        <h4>Применение:</h4>
+                        <p>Для внутренних отделочных работ, выравнивания стен и потолков.</p>
+                    </div>
+                </div>
+                <div id="tile-glue-details" class="product-detail">
+                    <div class="product-detail-image">
+                        <div class="detail-slider">
+                            <img src="https://img01.flagma-tm.com/photo/kafelny-kley-1739137_zoom.jpg" alt="Кафельный клей 1" class="detail-slide active" loading="lazy">
+                            <img src="https://via.placeholder.com/300x200?text=Кафельный+клей+2" alt="Кафельный клей 2" class="detail-slide" loading="lazy">
+                            <img src="https://via.placeholder.com/300x200?text=Кафельный+клей+3" alt="Кафельный клей 3" class="detail-slide" loading="lazy">
+                        </div>
+                        <div class="slider-dots">
+                            <span class="dot active" data-slide="0"></span>
+                            <span class="dot" data-slide="1"></span>
+                            <span class="dot" data-slide="2"></span>
+                        </div>
+                    </div>
+                    <div class="product-detail-content">
+                        <h3>Кафельный клей</h3>
+                        <p>Надёжный клей для укладки керамической плитки и керамогранита, обеспечивающий прочное сцепление.</p>
+                        <h4>Характеристики:</h4>
+                        <ul>
+                            <li>Прочность сцепления: ≥ 1 МПа</li>
+                            <li>Упаковка: 25 кг</li>
+                            <li>Время корректировки: 10 минут</li>
+                            <li>Открытое время: 20 минут</li>
+                        </ul>
+                        <h4>Применение:</h4>
+                        <p>Для укладки плитки на стены и пол в ванных, кухнях и других помещениях.</p>
+                    </div>
+                </div>
+                <div id="lime-details" class="product-detail">
+                    <div class="product-detail-image">
+                        <div class="detail-slider">
+                            <img src="https://img01.flagma-tm.com/photo/izvest-gashenaya-pushonka-1739134_big.jpg" alt="Известь 1" class="detail-slide active" loading="lazy">
+                            <img src="https://via.placeholder.com/300x200?text=Известь+2" alt="Известь 2" class="detail-slide" loading="lazy">
+                            <img src="https://via.placeholder.com/300x200?text=Известь+3" alt="Известь 3" class="detail-slide" loading="lazy">
+                        </div>
+                        <div class="slider-dots">
+                            <span class="dot active" data-slide="0"></span>
+                            <span class="dot" data-slide="1"></span>
+                            <span class="dot" data-slide="2"></span>
+                        </div>
+                    </div>
+                    <div class="product-detail-content">
+                        <h3>Известь</h3>
+                        <p>Гашеная известь высокого качества для строительных и отделочных растворов.</p>
+                        <h4>Характеристики:</h4>
+                        <ul>
+                            <li>Тип: гашеная</li>
+                            <li>Упаковка: 30 кг</li>
+                            <li>Чистота: ≥ 95%</li>
+                            <li>Плотность: 400 кг/м³</li>
+                        </ul>
+                        <h4>Применение:</h4>
+                        <p>Для штукатурки, побелки, приготовления строительных смесей.</p>
+                    </div>
+                </div>
+                <div id="drywall-details" class="product-detail">
+                    <div class="product-detail-image">
+                        <div class="detail-slider">
+                            <img src="https://img02.flagma-tm.com/photo/gipsokarton-9-5-mm-1739135_big.jpg" alt="ГКЛ 1" class="detail-slide active" loading="lazy">
+                            <img src="https://via.placeholder.com/300x200?text=ГКЛ+2" alt="ГКЛ 2" class="detail-slide" loading="lazy">
+                            <img src="https://via.placeholder.com/300x200?text=ГКЛ+3" alt="ГКЛ 3" class="detail-slide" loading="lazy">
+                        </div>
+                        <div class="slider-dots">
+                            <span class="dot active" data-slide="0"></span>
+                            <span class="dot" data-slide="1"></span>
+                            <span class="dot" data-slide="2"></span>
+                        </div>
+                    </div>
+                    <div class="product-detail-content">
+                        <h3>ГКЛ</h3>
+                        <p>Гипсокартонные листы для создания перегородок, потолков и других конструкций.</p>
+                        <h4>Характеристики:</h4>
+                        <ul>
+                            <li>Размер: 1200x2500 мм</li>
+                            <li>Толщина: 12.5 мм</li>
+                            <li>Вес: 29 кг/лист</li>
+                            <li>Тип: стандартный</li>
+                        </ul>
+                        <h4>Применение:</h4>
+                        <p>Для внутренней отделки, создания стен, перегородок и подвесных потолков.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="partners" id="partners">
+        <div class="container">
+            <h2>Наши партнеры</h2>
+            <div class="partners-carousel">
+                <div class="carousel-track">
+                    <div class="partner-logo">
+                        <img src="https://stroyka.uz/upload/resize_cache/iblock/5f3/250_250_1/5f38d15189d62565c2768232790df9f8.jpg" alt="Partner 1" loading="lazy">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/KNAUF_Logo_2024.svg/1200px-KNAUF_Logo_2024.svg.png" alt="KNAUF" loading="lazy">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/1/13/KAZ_Minerals_logo.svg" alt="KAZ Minerals" loading="lazy">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="https://www.megaflag.ru/sites/default/files/images/shop/products/tatneft.jpg" alt="Tatneft" loading="lazy">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="https://www.kazmi.kz/images/logo.png" alt="Kazmi" loading="lazy">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="https://optkatalog.ru/images/thumbnails/300/300/detailed/71/szr-salt.ru.png" alt="SZR Salt" loading="lazy">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="https://bwssk.gov.tm/api/v1/uploads/partner/1728883118310625235.png" alt="Partner 7" loading="lazy">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="https://www.turkmenportal.com.tm/images/uploads/catalog/webp/ce10edc9077b51e460e50c6dd3865fe1.webp" alt="Partner 8" loading="lazy">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/ru/thumb/c/ca/T%C3%BCrkmenStat.png/250px-T%C3%BCrkmenStat.png" alt="TurkmenStat" loading="lazy">
+                    </div>
+                    <!-- Дублируем для бесконечной анимации -->
+                    <div class="partner-logo">
+                        <img src="https://stroyka.uz/upload/resize_cache/iblock/5f3/250_250_1/5f38d15189d62565c2768232790df9f8.jpg" alt="Partner 1" loading="lazy">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/KNAUF_Logo_2024.svg/1200px-KNAUF_Logo_2024.svg.png" alt="KNAUF" loading="lazy">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/1/13/KAZ_Minerals_logo.svg" alt="KAZ Minerals" loading="lazy">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="https://www.megaflag.ru/sites/default/files/images/shop/products/tatneft.jpg" alt="Tatneft" loading="lazy">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="https://www.kazmi.kz/images/logo.png" alt="Kazmi" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contacts" id="contacts">
+        <div class="container">
+            <div class="contacts-content">
+                <div class="contacts-info">
+                    <h2>Контакты</h2>
+                    <div class="contacts-columns">
+                        <div class="contacts-column">
+                            <h3>Туркменистан</h3>
+                            <ul>
+                                <li><strong>Ашхабад:</strong> +993 12 345 678</li>
+                                <li><strong>Лебапский велаят:</strong> +993 44 053 636</li>
+                                <li><strong>Балканский велаят:</strong> +993 22 123 456</li>
+                                <li><strong>Мары:</strong> +993 52 789 012</li>
+                                <li><strong>Дашогуз:</strong> +993 32 456 789</li>
+                            </ul>
+                        </div>
+                        <div class="contacts-column">
+                            <h3>Международные контакты</h3>
+                            <ul>
+                                <li><strong>Россия:</strong> +7 495 123 45 67</li>
+                                <li><strong>Узбекистан:</strong> +998 71 234 56 78</li>
+                                <li><strong>Казахстан:</strong> +7 727 345 67 89</li>
+                                <li><strong>Турция:</strong> +90 212 456 78 90</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <p><strong>Email:</strong> stthk@gmail.com</p>
+                </div>
+                <div class="contacts-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1746.9043442666473!2d66.06905835112815!3d37.54852078798968!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sru!2sus!4v1744795978278!5m2!1sru!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <button id="scroll-top" class="scroll-top">↑</button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
